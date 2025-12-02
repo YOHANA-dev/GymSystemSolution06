@@ -2,7 +2,8 @@
 using Microsoft.AspNetCore.Mvc;
 
 namespace GymSystemPL.Controllers
-{
+{  
+
     public class HomeController : Controller
     {
         private readonly IAnalyticsService _analyticsService;
